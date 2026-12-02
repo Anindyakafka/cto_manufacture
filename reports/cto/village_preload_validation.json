@@ -1,0 +1,18 @@
+{
+  "source_form": "Odisha_BR_Citizen_Pilot_Baseline_v3_codedCTO_Hindi_Oriya.xlsx",
+  "output_form": "Odisha_CTO_village_preload.xlsx",
+  "source_sha256": "603d1defe21eea3a45d904d58e07a26bcd4f59f98cf907455935075c9b0a8603",
+  "data_rows": 5110,
+  "unique_village_codes": 5110,
+  "districts": 3,
+  "blocks": 29,
+  "gps": 730,
+  "gp_block_combinations_checked": 733,
+  "old_static_village_options": 5111,
+  "new_village_choice_rows": 2,
+  "other_survey_cells_unchanged": true,
+  "non_village_choices_unchanged": true,
+  "language_labels_and_village_codes_preserved": true,
+  "source_form_preserved": true,
+  "server_upload_or_compilation": "Not performed"
+}

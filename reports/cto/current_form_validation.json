@@ -1,0 +1,7 @@
+{
+  "form": "Odisha_CTO_village_preload_all_respondents.xlsx",
+  "survey!M56": "${block_id} != '' and ${gp_id} != ''",
+  "settings!C2": "2612020002",
+  "verified": "Only survey!M56 and settings!C2 changed from the archived preload form",
+  "server_compilation": "Not performed"
+}

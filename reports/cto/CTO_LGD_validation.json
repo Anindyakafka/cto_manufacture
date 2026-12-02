@@ -1,0 +1,61 @@
+{
+  "output": "Odisha_BR_Citizen_Pilot_Baseline_v3_codedCTO_LGD_updated.xlsx",
+  "choice_counts": {
+    "state": 1,
+    "district": 3,
+    "block": 29,
+    "gram_panchayat": 730,
+    "village": 5111
+  },
+  "non_location_choices_preserved": 568,
+  "original_sha256": "2ed1499f9a1f14384e532d4a1b69de8ae09d5463df83e93a5f476106e903a4cb",
+  "output_sha256": "ee8e88a4e59a87088293d4d0625fc502d4beb425b44caea1b047c61ab6a76984",
+  "source_village_paths_checked": 5110,
+  "multi_block_GPs": [
+    {
+      "gp_code": "115586",
+      "gp_name": "Kampala",
+      "district": "Anugola",
+      "block_codes": "3277 3280",
+      "block_names": "Athmallik; Kaniha",
+      "resolution": "Source mappings preserved; villages filtered by both GP and block"
+    },
+    {
+      "gp_code": "119428",
+      "gp_name": "Nahabeda",
+      "district": "Kendujhar",
+      "block_codes": "3445 3450",
+      "block_names": "Champua; Jhumpura",
+      "resolution": "Source mappings preserved; villages filtered by both GP and block"
+    },
+    {
+      "gp_code": "119503",
+      "gp_name": "Khuntapada",
+      "district": "Kendujhar",
+      "block_codes": "3448 3454",
+      "block_names": "Harichadanpur; Saharapada",
+      "resolution": "Source mappings preserved; villages filtered by both GP and block"
+    }
+  ],
+  "survey_cells_changed": {
+    "V53": "filter=${state}",
+    "V54": "filter=${district}",
+    "V55": "selected(filter, ${block_id})",
+    "V56": "(filter=${gp_id} and block_filter=${block_id}) or value='-997'"
+  },
+  "other_zip_members_byte_identical": true,
+  "notes": [
+    "All source districts/blocks/GPs/villages included, not restricted to the asset-audit sample.",
+    "English LGD names copied into label:hindi where source Hindi names were unavailable; no invented translations.",
+    "District Anugola retains the source spelling from anugul.xlsx.",
+    "One universal Others choice, value -997, preserves the existing village_id_others relevance.",
+    "GP filter contains a space-separated set of parent block codes; selected() tests membership.",
+    "Other survey content, settings, labels, calculations, and nawada_pilot_sample preload references are unchanged.",
+    "Local structural/hierarchy verification completed; no SurveyCTO server upload or compilation performed."
+  ],
+  "references": [
+    "https://docs.surveycto.com/02-designing-forms/03-advanced-topics/02.cascading-selects.html",
+    "https://www.surveycto.com/kb/how-to-create-a-choice-filter/",
+    "https://dilrmp.gov.in/dilrmpold/dashboard/state-list-dashboard"
+  ]
+}

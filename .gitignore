@@ -1,0 +1,18 @@
+# Python and local environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Temporary build files and editor/Office locks
+work/
+~$*
+*.log
+.DS_Store
+Thumbs.db
+
+# Reusable local API cache; reviewed translation records remain versioned
+/data/processed/translations/CTO_language_cache.json

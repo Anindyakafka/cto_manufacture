@@ -1,0 +1,26 @@
+[
+  {
+    "sheet": "choices",
+    "row": 29,
+    "before": "GRS / PRS",
+    "after": "ଜିଆରଏସ୍ / ପିଆରଏସ୍"
+  },
+  {
+    "sheet": "choices",
+    "row": 126,
+    "before": "P.R.S. (PRS)",
+    "after": "ପିଆରଏସ୍"
+  },
+  {
+    "sheet": "choices",
+    "row": 131,
+    "before": "CRP (CRP)",
+    "after": "ସିଆରପି"
+  },
+  {
+    "sheet": "choices",
+    "row": 132,
+    "before": "M.B.K. (MBK)",
+    "after": "ଏମ୍ବିକେ"
+  }
+]
