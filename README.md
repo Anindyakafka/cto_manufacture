@@ -14,6 +14,7 @@ cto_manufacture/
 |   |   |-- assets/              Original asset workbook and Stata dataset
 |   |   `-- lgd/                 Original district mapping workbooks
 |   `-- processed/
+|       |-- assets/              Combined asset-prefill CSV
 |       |-- asset_allocations/   GP counts and 4/8-auditor assignment previews
 |       |-- translations/       Translation records and reusable local cache
 |       `-- villages/           Excel copy of the village CSV
@@ -26,7 +27,7 @@ cto_manufacture/
 |   `-- cto/                    LGD, translation and preload preparation
 |-- outputs/
 |   `-- auditor_images/
-|       `-- 1 ... 8/            District / block / GP / asset-ID photos
+|       `-- 1 ... 8/            Historical allocation manifests; photos removed
 |-- reports/
 |   |-- assets/                 Details of the 27 missing images
 |   |-- cto/                    Form and hierarchy validation reports
@@ -43,8 +44,10 @@ python -m pip install -r requirements.txt
 python scripts/audit_images.py analyze
 ```
 
-The audit sample has 1,061 assets: 1,034 photos downloaded and 27 unavailable. Existing assignments, status CSVs and photos are kept together under `outputs/auditor_images/`. Photo filenames are asset IDs; stored photo paths are relative to the repository root.
+The updated audit sample has 1,061 assets: 550 main and 511 buffer. The combined CTO prefill is [`data/processed/assets/odisha_assets_prefill.csv`](data/processed/assets/odisha_assets_prefill.csv); regenerate it with `python scripts/export_asset_prefill.py`. All asset details and photo-link columns are retained, with a unique `assetid_key` added.
 
-See [CTO upload instructions](docs/cto_upload.md), [form rebuild steps](docs/rebuild_cto.md), and the [asset-image workflow](docs/asset_images.md).
+The previous 1,034 downloaded photos were removed on 2026-12-03. Files under `outputs/auditor_images/`, the saved assignment previews and the 27-missing-image report describe the previous run. Their image paths are historical; a new allocation/download plan is pending.
+
+See the [asset prefill notes](docs/asset_prefill.md), [CTO upload instructions](docs/cto_upload.md), [form rebuild steps](docs/rebuild_cto.md), and the [asset-image workflow](docs/asset_images.md).
 
 The original inputs, earlier forms and useful audit reports are retained. Python bytecode caches, an empty service log, an obsolete rename log, old notes and a superseded untranslated workbook have been removed. Future Office lock files are ignored. Temporary rebuild files go into ignored `work/`. Machine-assisted translations still need native-speaker review before field use.
