@@ -31,7 +31,8 @@ cto_manufacture/
 |-- reports/
 |   |-- assets/                 Details of the 27 missing images
 |   |-- cto/                    Form and hierarchy validation reports
-|   `-- translations/           Translation review history
+|   |-- translations/           Translation review history
+|   `-- supervisors/            Angul and Dhenkanal sarpanch contact sheets
 |-- docs/                       Upload, rebuild and image workflow notes
 |-- requirements.txt
 `-- LICENSE
@@ -44,10 +45,12 @@ python -m pip install -r requirements.txt
 python scripts/audit_images.py analyze
 ```
 
-The updated audit sample has 1,061 assets: 550 main and 511 buffer. The combined CTO prefill is [`data/processed/assets/odisha_assets_prefill.csv`](data/processed/assets/odisha_assets_prefill.csv); regenerate it with `python scripts/export_asset_prefill.py`. All asset details and photo-link columns are retained, with a unique `assetid_key` added.
+The updated audit sample has 1,289 assets: 664 main and 625 buffer. The combined CTO prefill is [`data/processed/assets/odisha_assets_prefill.csv`](data/processed/assets/odisha_assets_prefill.csv); regenerate it with `python scripts/export_asset_prefill.py`. All asset details and photo-link columns are retained, with a unique `assetid_key` added.
 
 The previous 1,034 downloaded photos were removed on 2026-12-03. Files under `outputs/auditor_images/`, the saved assignment previews and the 27-missing-image report describe the previous run. Their image paths are historical; a new allocation/download plan is pending.
 
 See the [asset prefill notes](docs/asset_prefill.md), [CTO upload instructions](docs/cto_upload.md), [form rebuild steps](docs/rebuild_cto.md), and the [asset-image workflow](docs/asset_images.md).
 
 The original inputs, earlier forms and useful audit reports are retained. Python bytecode caches, an empty service log, an obsolete rename log, old notes and a superseded untranslated workbook have been removed. Future Office lock files are ignored. Temporary rebuild files go into ignored `work/`. Machine-assisted translations still need native-speaker review before field use.
+
+Supervisor contact sheets for [Angul](reports/supervisors/Angul_main_GP_village_leader_contacts.docx) and [Dhenkanal](reports/supervisors/Dhenkanal_main_GP_village_leader_contacts.docx) are in `reports/supervisors/`, with PDF copies and the source contact crosswalk. They cover the 46 main GPs in these two districts and use Gram Manchitra public profiles checked on 23 December 2026.
